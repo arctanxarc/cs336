@@ -1,0 +1,26 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Pytest: test_train_bpe",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "pytest",
+            "args": [
+                "tests/test_train_bpe.py"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "train_BPE_tokenizer",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "cs336_basics/train_BPE_tokenizer.py",
+            "console": "integratedTerminal"
+        }
+    ]
+}
